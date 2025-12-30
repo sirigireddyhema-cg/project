@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  /* Custom theme extensions can go here */
+}
+
+@layer base {
+  body {
+    /* @apply bg-slate-50 text-slate-900; - @apply might need postcss plugin or different syntax in v4 JS-in-CSS, but in standard CSS file it works if using the plugin */
+    background-color: var(--color-slate-50);
+    color: var(--color-slate-900);
+  }
+}

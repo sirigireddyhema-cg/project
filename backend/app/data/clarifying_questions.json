@@ -1,0 +1,30 @@
+{
+  "Hardware Issues": [
+    "Is the device powered on?",
+    "Have you tried restarting the device?",
+    "Are all cables properly connected?",
+    "Is there any visible damage to the hardware?",
+    "When did the issue first occur?"
+  ],
+  "Software Installation & Updates": [
+    "What software are you trying to install or update?",
+    "Does your system meet the minimum requirements?",
+    "Are you getting any error messages? If yes, what are they?",
+    "Have you tried running the installer as administrator?",
+    "Is your antivirus blocking the installation?"
+  ],
+  "Network & Connectivity": [
+    "Are other devices able to connect to the same network?",
+    "Have you tried restarting your router or modem?",
+    "Can you see the network in your available networks list?",
+    "Are you using Wi‑Fi or an Ethernet connection?",
+    "Have you recently changed your network password?"
+  ],
+  "Access & Permissions": [
+    "Which system or application are you trying to access?",
+    "What is the username/email you use for this system?",
+    "What exact error message do you receive?",
+    "When did you last have access?",
+    "Have you recently changed your password?"
+  ]
+}
